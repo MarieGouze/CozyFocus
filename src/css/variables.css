@@ -1,0 +1,101 @@
+/* =============================================
+   CozyFocus — 设计令牌 (Design Tokens)
+   浅蓝 #66ccff + 奶黄配色方案
+   ============================================= */
+
+:root {
+  /* ---- 房间色调（浅蓝+奶黄） ---- */
+  --room-wall: #FFF8E8;
+  /* 墙壁：奶黄色 */
+  --room-wall-shadow: #F0E8D4;
+  --room-floor: #D4B896;
+  /* 地板：暖木色 */
+  --room-floor-dark: #C4A880;
+  --room-baseboard: #B89B72;
+
+  /* ---- 家具木色 ---- */
+  --wood-light: #D4B896;
+  --wood-medium: #B89B72;
+  --wood-dark: #8A7254;
+  --wood-desk: #C4A87A;
+
+  /* ---- 窗户 ---- */
+  --window-frame: #C4AC8A;
+  --window-sky-day: linear-gradient(180deg, #66ccff 0%, #99ddff 40%, #cceeff 100%);
+  --window-sky-sunset: linear-gradient(180deg, #ff9966 0%, #ff7799 30%, #cc88bb 100%);
+  --window-sky-night: linear-gradient(180deg, #2A3A5C 0%, #3A4A6C 50%, #4A5A7C 100%);
+  --window-sky-morning: linear-gradient(180deg, #88ccee 0%, #aaddee 50%, #ddeeff 100%);
+  --window-curtain: #E8E0D0;
+
+  /* ---- 主色调（浅蓝+奶黄主题） ---- */
+  --color-bg-primary: #2A2824;
+  --color-bg-card: rgba(42, 38, 32, 0.65);
+  --color-bg-card-hover: rgba(42, 38, 32, 0.8);
+  --color-bg-card-light: rgba(255, 248, 232, 0.1);
+
+  /* ---- 房间装饰色（浅蓝+奶黄系） ---- */
+  --room-accent-blue: rgba(102, 204, 255, 0.15);
+  /* 低透蓝 */
+  --room-accent-blue-mid: rgba(102, 204, 255, 0.25);
+  --room-accent-yellow: #FFF5DC;
+  /* 奶黄 */
+  --room-accent-yellow-soft: #FFF0CC;
+  --room-accent-blue-solid: #88CCEE;
+  /* 实色浅蓝 */
+
+  /* ---- 文字色 ---- */
+  --color-text-primary: #F5EDE3;
+  --color-text-secondary: #C8B8A4;
+  --color-text-muted: #8B7D6B;
+  --color-text-dark: #5D4E3C;
+
+  /* ---- 暖色强调 ---- */
+  --color-accent-peach: #F0B088;
+  --color-accent-rose: #E0A8A8;
+  --color-accent-sage: #A8CCA0;
+  --color-accent-lavender: #B8A9D9;
+  --color-accent-butter: #F0DDA8;
+  --color-accent-sky: #88CCEE;
+  --color-accent-amber: #D4A54A;
+
+  /* ---- 功能色 ---- */
+  --color-focus: #88CCEE;
+  --color-break: #A8CCA0;
+  --color-coin: #F0DDA8;
+
+  /* ---- 光影 ---- */
+  --lamp-glow: rgba(255, 220, 130, 0.12);
+  --lamp-glow-strong: rgba(255, 220, 130, 0.25);
+  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.18);
+  --shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  /* ---- 毛玻璃 ---- */
+  --glass-blur: blur(16px);
+  --glass-blur-light: blur(8px);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.06);
+  --glass-border-light: 1px solid rgba(255, 255, 255, 0.1);
+
+  /* ---- 圆角 ---- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ---- 字体 ---- */
+  --font-family: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 28px;
+  --font-size-timer: 48px;
+
+  /* ---- 过渡 ---- */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 600ms ease;
+  --transition-ambient: 3s ease;
+}

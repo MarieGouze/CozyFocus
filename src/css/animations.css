@@ -1,0 +1,258 @@
+/* =============================================
+   CozyFocus — 动画与微动效
+   Spirit City 风格：细腻、温馨、有生活感
+   ============================================= */
+
+/* ---- 台灯光晕呼吸 ---- */
+@keyframes lampGlow {
+
+    0%,
+    100% {
+        opacity: 0.7;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+/* ---- 窗帘轻摆 ---- */
+@keyframes curtainSway {
+
+    0%,
+    100% {
+        transform: skewX(0deg);
+    }
+
+    25% {
+        transform: skewX(0.5deg);
+    }
+
+    75% {
+        transform: skewX(-0.3deg);
+    }
+}
+
+/* ---- 植物轻摇 ---- */
+@keyframes plantSway {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    33% {
+        transform: rotate(1.5deg);
+    }
+
+    66% {
+        transform: rotate(-1deg);
+    }
+}
+
+/* ---- 猫咪呼吸 ---- */
+@keyframes catBreathe {
+
+    0%,
+    100% {
+        transform: scaleY(1);
+    }
+
+    50% {
+        transform: scaleY(1.03);
+    }
+}
+
+/* ---- 星星闪烁（串灯） ---- */
+@keyframes twinkle {
+
+    0%,
+    100% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes twinkle2 {
+
+    0%,
+    100% {
+        opacity: 0.6;
+    }
+
+    30% {
+        opacity: 0.2;
+    }
+
+    70% {
+        opacity: 1;
+    }
+}
+
+/* ---- 蒸汽上升（咖啡杯） ---- */
+@keyframes steamRise {
+    0% {
+        opacity: 0.6;
+        transform: translateY(0) scaleX(1);
+    }
+
+    50% {
+        opacity: 0.3;
+        transform: translateY(-12px) scaleX(1.3);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-24px) scaleX(0.8);
+    }
+}
+
+/* ---- 云朵飘移 ---- */
+@keyframes cloudDrift {
+    0% {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.6;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateX(80px);
+        opacity: 0;
+    }
+}
+
+/* ---- UI 淡入 ---- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ---- 计时器呼吸光圈 ---- */
+@keyframes timerPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(102, 204, 255, 0.25);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgba(102, 204, 255, 0);
+    }
+}
+
+@keyframes timerPulseGreen {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(168, 187, 160, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgba(168, 187, 160, 0);
+    }
+}
+
+/* ---- 硬币 +1 弹出 ---- */
+@keyframes coinPop {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5);
+    }
+
+    40% {
+        opacity: 1;
+        transform: translateY(-16px) scale(1.1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-32px) scale(0.7);
+    }
+}
+
+/* ---- 角色微微点头/打字 ---- */
+@keyframes typing {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-2px);
+    }
+
+    75% {
+        transform: translateY(1px);
+    }
+}
+
+/* ---- 工具类 ---- */
+.anim-fadeIn {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.anim-fadeInUp {
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+.anim-slideUp {
+    animation: slideUp 0.4s ease forwards;
+}
+
+.anim-slideInLeft {
+    animation: slideInLeft 0.4s ease forwards;
+}
